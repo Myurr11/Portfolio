@@ -1,8 +1,16 @@
+import type { CSSProperties } from "react";
+import ProjectList from "@/components/ProjectList";
+
 const projects = [
-  { tag: "Mobile app · Aug 2026", name: "Petliva", href: "#", stack: "React Native · Expo Router · TypeScript · Supabase · Zustand",
+  { tag: "Mobile app · Aug 2026", name: "Petliva", href: "https://github.com/Myurr11/Petliva", stack: "React Native · Expo Router · TypeScript · Supabase · Zustand",
     desc: "Pet-care app with a 7-step onboarding, dual dry/wet food-tracking rings, 7-day insight charts, a vet module and a food inventory that estimates days of stock left." },
-  { tag: "Live client app · Feb–Mar 2026", name: "Salon Management System", href: "#", stack: "React Native · TypeScript · Supabase",
+  { tag: "Live client app · Feb–Mar 2026", name: "Salon Management System", href: "https://github.com/Myurr11/salon-management-application", stack: "React Native · TypeScript · Supabase",
     desc: "Runs daily operations for a real salon business with 2–3 branches and 5 staff: billing, inventory, attendance, appointments, credits and revenue dashboards." },
+  { tag: "Full-stack web app · Nov 2024 – Jan 2025", name: "College Complaint & Suggestion Portal", href: "https://github.com/Myurr11/College-complaint-portal-w-firebase", stack: "React · Firebase Auth · Firestore · Chart.js · Tailwind CSS · React Router",
+    desc: "Led a team building a portal with student and admin dashboards, real-time complaint tracking, analytics charts and role-based routing, deployed on Firebase Hosting." },
+];
+const heroPics = [
+  { src: "/hero/train.jpg", alt: "Mayur on a train", x: "14%", y: "10%", w: "72%", r: "-2deg", z: 1, pos: "50% 30%" },
 ];
 const experience = [
   { when: "09/2025 – 03/2026", where: "Remote", role: "ReactJS Development Intern", org: "CometChat",
@@ -42,18 +50,18 @@ export default function Home() {
     <main>
       <div className="hero"><div className="wrap"><div className="split">
         <div className="txt">
-          <p className="kick">Frontend &amp; mobile development</p>
-          <h1>Mayur<br />Joshi</h1>
+          <p className="kick">Hello, nice to meet you</p>
+          <h1>I’m<br />Mayur.</h1>
           <p className="sub">Building with care</p>
-          <p style={{ maxWidth: "42ch" }}>I build responsive web and mobile products with React and React Native, with a close eye on how they feel to use.</p>
+          <p style={{ maxWidth: "44ch" }}>I build responsive web and mobile products with React and React Native, with a close eye on how they feel to use.</p>
           <p className="quote">“Good software feels obvious. Getting it to feel that way is the work.”</p>
         </div>
-        <div className="art" role="img" aria-label="Abstract line illustration of layered waves">
-          <svg viewBox="0 0 400 520" preserveAspectRatio="xMidYMid slice" fill="none" stroke="#171717" strokeWidth="2.2" strokeLinecap="round">
-            {Array.from({ length: 9 }, (_, i) => (
-              <path key={i} d={`M-20 ${420 - i * 20}C60 ${300 - i * 20} 160 ${260 - i * 24} ${260 + i * 2} ${300 - i * 20}S${380 + i * 6} ${420 - i * 20} 440 ${330 - i * 22}`} />
-            ))}
-          </svg>
+        <div className="art scatter">
+          {heroPics.map((p) => (
+            <figure className="pic" key={p.src} style={{ "--x": p.x, "--y": p.y, "--w": p.w, "--r": p.r, zIndex: p.z } as CSSProperties}>
+              <img src={p.src} alt={p.alt} style={{ objectPosition: p.pos }} />
+            </figure>
+          ))}
         </div>
       </div></div></div>
 
@@ -69,14 +77,7 @@ export default function Home() {
 
       <section id="projects" className="dark"><div className="wrap">
         <p className="label">02 | Projects</p><h2>Built and shipped</h2>
-        <div style={{ marginTop: 56 }}>
-          {projects.map((p) => (
-            <div className="item" key={p.name}>
-              <div><p className="tags">{p.tag}</p><h3>{p.name}</h3></div>
-              <div><p>{p.desc}</p><p className="tags">{p.stack}</p><a className="link" href={p.href}>View repository →</a></div>
-            </div>
-          ))}
-        </div>
+        <ProjectList projects={projects} />
       </div></section>
 
       <section id="cases"><div className="wrap">

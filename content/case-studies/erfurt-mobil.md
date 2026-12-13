@@ -62,6 +62,9 @@ The older, physically smaller iPhone therefore shows more of what matters than t
 
 *Recommendation:* departures first on both platforms. Keep the editorial banner, but as a slim card below the task content.
 
+![iPhone 12 mini (iOS): Home](/case-studies/erfurt-mobil/ios-home.jpg)
+![Galaxy S24 (Android): Home](/case-studies/erfurt-mobil/android-home.jpg)
+
 **2. Android connection results hide the information needed to choose**
 
 On iOS the Connections screen opens with results already loaded from the current location. Each card shows departure and arrival times, total duration, number of transfers, walking time to the first stop and colour-coded line badges for the whole journey (for example a bus line, a second bus line, then a regional train). Results are grouped under “Today” and “Tomorrow”.
@@ -72,6 +75,9 @@ On Android I first have to tap “Show connections”. The results list then sho
 
 *Recommendation:* put decision-critical data in the list itself: lines, transfers, walking time and a live delay indicator. Keep detail views for the step-by-step route.
 
+![iPhone 12 mini (iOS): Connections](/case-studies/erfurt-mobil/ios-connections.jpg)
+![Galaxy S24 (Android): Connections](/case-studies/erfurt-mobil/android-connections.jpg)
+
 **3. The disruption feed is citywide and unfiltered**
 
 Both platforms list disruptions for lines 90, 92, 3 and 6. None of those lines appeared in my nearby departures. On Android the latest report is also promoted to the home screen, and the bell icon carries a red badge, so the app signals urgency for information that does not affect me. The feed also mixes relative timestamps (“7 hours ago”) with absolute ones (“11.12.2026 14:19”), and Android shows the raw social-media source with an outdated bird icon.
@@ -80,6 +86,9 @@ Both platforms list disruptions for lines 90, 92, 3 and 6. None of those lines a
 
 *Recommendation:* filter messages by favourite stops and lines, with a toggle for “all of Erfurt”. Reserve badges for disruptions that affect the rider.
 
+![iPhone 12 mini (iOS): Messages](/case-studies/erfurt-mobil/ios-messages.jpg)
+![Galaxy S24 (Android): Reports](/case-studies/erfurt-mobil/android-reports.jpg)
+
 **4. Ticket validity is shown on iOS but not on Android**
 
 The iOS ticket screen shows a green “Valid” status next to the ticket name, plus Edit and menu actions. The Android ticket screen shows the same details (name, ticket number, validity dates) and a “Select another ticket” button, but no validity indicator. For a screen that may be shown to an inspector, a clear status is the most important element.
@@ -87,6 +96,9 @@ The iOS ticket screen shows a green “Valid” status next to the ticket name, 
 *Heuristics affected:* visibility of system status.
 
 *Recommendation:* show an explicit status chip (Valid, Expired, Not yet valid) at the top of the ticket on both platforms.
+
+![iPhone 12 mini (iOS): Ticket](/case-studies/erfurt-mobil/ios-ticket.jpg)
+![Galaxy S24 (Android): Ticket](/case-studies/erfurt-mobil/android-ticket.jpg)
 
 ### Medium impact
 
@@ -99,6 +111,9 @@ The iOS ticket screen shows a green “Valid” status next to the ticket name, 
 **8. Red text on dark backgrounds has weak contrast.** Small red labels, section titles and the active tab on both platforms look close to or below the 4.5:1 ratio recommended for small text (WCAG 2.2, level AA). This is a visual estimate; a measured check against the real colour tokens is a planned follow-up.
 
 **9. Departures: search and previews differ.** On iOS the search field is always visible and stops expand in place. On Android search is a separate tab, and only the first stop shows departures in the list. Stop names are also formatted differently (“Schmalkalden, Stadion” versus “Stadion” with the city as a subtitle).
+
+![iPhone 12 mini (iOS): Departures](/case-studies/erfurt-mobil/ios-departures.jpg)
+![Galaxy S24 (Android): Departures](/case-studies/erfurt-mobil/android-departures.jpg)
 
 ### Polish
 

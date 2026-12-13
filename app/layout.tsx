@@ -14,7 +14,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={mono.className}>
       <body>
         <header className="bar"><div className="wrap">
-          <a className="brand" href="/">Mayur Joshi</a>
+          <a className="brand" href="/">Portfolio</a>
           <nav aria-label="Main"><ul>
             {[["About", "about"], ["Work", "projects"], ["Cases", "cases"], ["Resume", "experience"], ["Contact", "contact"]].map(([l, id]) => (
               <li key={id}><a href={`/#${id}`}>{l}</a></li>
