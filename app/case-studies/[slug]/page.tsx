@@ -18,7 +18,8 @@ export default async function CaseStudy({ params }: { params: Promise<{ slug: st
           p: ({ children }) => {
             const kids = React.Children.toArray(children).filter((c) => !(typeof c === "string" && !c.trim()));
             const onlyShots = kids.length > 0 && kids.every((c) => React.isValidElement(c) && c.type === Shot);
-            return onlyShots ? <div className="shots">{kids}</div> : <p>{children}</p>;
+            const wide = onlyShots && kids.some((c) => String((c as React.ReactElement<{ src?: string }>).props.src ?? "").includes("bottom-navigation"));
+            return onlyShots ? <div className={wide ? "shots wide" : "shots"}>{kids}</div> : <p>{children}</p>;
           },
         }}
       >

@@ -2,13 +2,14 @@ import type { CSSProperties } from "react";
 import ProjectList from "@/components/ProjectList";
 
 const projects = [
-  { tag: "Mobile app · Aug 2026", name: "Petliva", href: "https://github.com/Myurr11/Petliva", stack: "React Native · Expo Router · TypeScript · Supabase · Zustand",
+  { tag: "Mobile app · Aug 2026", name: "Petliva", href: "#", stack: "React Native · Expo Router · TypeScript · Supabase · Zustand",
     desc: "Pet-care app with a 7-step onboarding, dual dry/wet food-tracking rings, 7-day insight charts, a vet module and a food inventory that estimates days of stock left." },
-  { tag: "Live client app · Feb–Mar 2026", name: "Salon Management System", href: "https://github.com/Myurr11/salon-management-application", stack: "React Native · TypeScript · Supabase",
+  { tag: "Live client app · Feb–Mar 2026", name: "Salon Management System", href: "#", stack: "React Native · TypeScript · Supabase",
     desc: "Runs daily operations for a real salon business with 2–3 branches and 5 staff: billing, inventory, attendance, appointments, credits and revenue dashboards." },
-  { tag: "Full-stack web app · Nov 2024 – Jan 2025", name: "College Complaint & Suggestion Portal", href: "https://github.com/Myurr11/College-complaint-portal-w-firebase", stack: "React · Firebase Auth · Firestore · Chart.js · Tailwind CSS · React Router",
+  { tag: "Full-stack web app · Nov 2024 – Jan 2025", name: "College Complaint & Suggestion Portal", href: "#", stack: "React · Firebase Auth · Firestore · Chart.js · Tailwind CSS · React Router",
     desc: "Led a team building a portal with student and admin dashboards, real-time complaint tracking, analytics charts and role-based routing, deployed on Firebase Hosting." },
 ];
+// Hero picture: swap the src for your own file in /public/hero/.
 const heroPics = [
   { src: "/hero/train.jpg", alt: "Mayur on a train", x: "14%", y: "10%", w: "72%", r: "-2deg", z: 1, pos: "50% 30%" },
 ];
@@ -87,6 +88,13 @@ export default function Home() {
           <div><p className="kick">UX audit · iOS vs Android</p>
             <p>A comparison of ten screens across two devices of a public transport app: heuristic evaluation, root causes and a redesign proposal.</p>
             <a className="link" href="/case-studies/erfurt-mobil">Read case study →</a></div>
+        </div>
+      
+        <div className="case">
+          <div><p className="big">BOTTOM<br />BARS</p></div>
+          <div><p className="kick">UX audit · iOS vs Android navigation</p>
+            <p>How four popular apps draw their bottom navigation bar on each platform, how Liquid Glass and Material 3 are really being adopted, and why iOS is inconsistent with itself.</p>
+            <a className="link" href="/case-studies/bottom-navigation-bars">Read case study →</a></div>
         </div>
       </div></section>
 
